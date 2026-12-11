@@ -15,4 +15,4 @@ metadata:
       title: Code Terraform de l'ALB
 spec:
   type: load-balancer
-  owner: group:default/guests
+  owner: user:default/mdq6vxnlcjczndixmzu1
