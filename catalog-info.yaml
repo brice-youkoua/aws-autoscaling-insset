@@ -2,7 +2,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Resource
 metadata:
   name: brice-alb
-  title: Application restaurant
+  title: brice-alb
   description: Web application restaurant with AWS ALB and autoscaling group
   annotations:
     github.com/project-slug: brice-youkoua/aws-autoscaling-insset
