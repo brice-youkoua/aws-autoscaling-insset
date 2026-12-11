@@ -11,8 +11,10 @@ metadata:
     - alb
     - terraform
   links:
-    - url: https://github.com/brice-youkoua/aws-autoscaling-insset/blob/main/alb.tf
-      title: Code Terraform de l'ALB
+    - url: http://insset-ccm-alb-private-1456412279.us-east-1.elb.amazonaws.com
+      title: ALB AWS (URL publique)
+      icon: web
+
 spec:
   type: load-balancer
-  owner: user:default/mdq6vxnlcjczndixmzu1
+  owner: group:default/students
