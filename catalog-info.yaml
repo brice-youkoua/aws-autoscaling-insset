@@ -1,9 +1,9 @@
 apiVersion: backstage.io/v1alpha1
 kind: Resource
 metadata:
-  name: brice.youkoua-alb
-  title: brice.youkoua-alb
-  description: Application Load Balancer
+  name: brice-alb
+  title: Application restaurant
+  description: Web application restaurant with AWS ALB and autoscaling group
   annotations:
     github.com/project-slug: brice-youkoua/aws-autoscaling-insset
   tags:
