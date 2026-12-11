@@ -3,7 +3,7 @@ kind: Resource
 metadata:
   name: brice.youkoua-alb
   title: brice.youkoua-alb
-  description: Application Load Balancer (aws_lb.alb) devant l'Auto Scaling Group
+  description: Application Load Balancer
   annotations:
     github.com/project-slug: brice-youkoua/aws-autoscaling-insset
   tags:
