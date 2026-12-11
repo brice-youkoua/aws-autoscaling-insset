@@ -11,7 +11,7 @@ metadata:
     - alb
     - terraform
   links:
-    - url: https://github.com/brice-youkoua/aws-autoscaling-insset/blob/master/alb.tf
+    - url: https://github.com/brice-youkoua/aws-autoscaling-insset/blob/main/alb.tf
       title: Code Terraform de l'ALB
 spec:
   type: load-balancer
