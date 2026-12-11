@@ -15,5 +15,4 @@ metadata:
       title: Code Terraform de l'ALB
 spec:
   type: load-balancer
-  owner: user:default/brice.youkoua
-  system: insset-ccm
+  owner: group:default/guests
